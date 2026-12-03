@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amit C. Bandivaddar — Civil Engineering Student</title>
+<meta name="description" content="Amit C. Bandivaddar — Civil Engineering student at KLS Gogte Institute of Technology, Belagavi. Structural engineering, construction technology, AutoCAD and 3D building modelling.">
+<meta name="author" content="Amit C. Bandivaddar">
+<meta name="theme-color" content="#12395f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amit C. Bandivaddar — Civil Engineering Student">
+<meta property="og:description" content="Engineering the future, one foundation at a time. Portfolio of a civil engineering student at KLS Gogte Institute of Technology, Belagavi.">
+<meta property="og:image" content="profile.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2312395f'/><text x='50' y='68' font-size='52' font-family='Georgia,serif' fill='%23fff' text-anchor='middle'>A</text></svg>">
+<style>
+  :root{
+    --ink:#0f1b2d;
+    --body:#44536b;
+    --muted:#78869c;
+    --accent:#12395f;
+    --accent-soft:#e8eff6;
+    --orange:#e2660d;
+    --orange-deep:#b8500a;
+    --orange-soft:#fdf0e5;
+    --orange-line:#f4d2b4;
+    --line:#e2e7ee;
+    --bg:#fbfcfd;
+    --card:#ffffff;
+    --max:1080px;
+    --shadow:0 1px 2px rgba(16,24,40,.05);
+    --shadow-lg:0 14px 34px rgba(16,24,40,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--body);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.22;margin:0}
+  a{color:var(--accent)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  /* ---------- navigation ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:60;
+    background:rgba(251,252,253,.88);
+    backdrop-filter:saturate(180%) blur(10px);
+    border-bottom:1px solid var(--line);
+    border-top:3px solid var(--orange);
+  }
+  .nav-inner{max-width:var(--max);margin:0 auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+  .brand{font-family:Georgia,serif;font-size:17.5px;color:var(--ink);text-decoration:none;letter-spacing:.2px;white-space:nowrap}
+  .brand span{color:var(--accent)}
+  .nav-right{display:flex;align-items:center;gap:24px}
+  .nav-links{display:flex;gap:22px;align-items:center}
+  .nav-links a{color:var(--body);text-decoration:none;font-size:14.5px;position:relative;padding:4px 0;white-space:nowrap}
+  .nav-links a:hover{color:var(--orange-deep)}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:0;background:var(--orange);transition:width .25s}
+  .nav-links a:hover::after{width:100%}
+  .nav-links a.cv-link{display:none}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:7px;text-decoration:none;
+    background:var(--accent);color:#fff;font-size:14px;font-weight:600;
+    padding:9px 15px;border-radius:7px;white-space:nowrap;
+    box-shadow:0 4px 12px rgba(18,57,95,.18);transition:transform .15s,box-shadow .2s;
+  }
+  .nav-cta:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(18,57,95,.26)}
+  .nav-cta svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 10px;cursor:pointer}
+  .menu-btn span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    border-bottom:1px solid var(--line);
+    background:var(--bg);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(to right, rgba(18,57,95,.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(18,57,95,.07) 1px, transparent 1px);
+    background-size:34px 34px;background-position:center top;
+    -webkit-mask-image:radial-gradient(110% 92% at 50% 0%, #000 22%, transparent 80%);
+    mask-image:radial-gradient(110% 92% at 50% 0%, #000 22%, transparent 80%);
+  }
+  .hero::after{
+    content:"";position:absolute;top:-150px;right:-130px;width:540px;height:440px;
+    background:radial-gradient(closest-side, rgba(226,102,13,.16), rgba(226,102,13,0));
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:1;padding:84px 24px 92px;max-width:var(--max);margin:0 auto;text-align:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--orange-deep);background:var(--orange-soft);
+    border:1px solid var(--orange-line);border-radius:999px;padding:7px 16px;margin-bottom:24px;
+  }
+  .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--orange)}
+  .hero h1{font-size:clamp(30px,6.4vw,60px);letter-spacing:-.5px;overflow-wrap:break-word}
+  .hero .tagline{font-size:clamp(16.5px,2.3vw,20px);max-width:660px;margin:18px auto 0;color:var(--body)}
+  .motto{
+    font-family:Georgia,serif;font-style:italic;color:var(--orange-deep);
+    font-size:17px;margin:28px auto 0;
+  }
+  .motto-by{font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:11px 0 0}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;
+    font-size:15px;font-weight:600;padding:12px 24px;border-radius:8px;border:1px solid transparent;
+    transition:transform .15s,box-shadow .2s,background .2s;cursor:pointer;
+  }
+  .btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(18,57,95,.18)}
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(18,57,95,.26)}
+  .btn-ghost{border-color:var(--orange-line);color:var(--orange-deep);background:rgba(255,255,255,.75)}
+  .btn-ghost:hover{background:#fff;transform:translateY(-1px)}
+  .hero-note{font-size:13px;color:var(--muted);margin:22px 0 0}
+
+  /* ---------- sections ---------- */
+  section{padding:80px 0}
+  section + section{border-top:1px solid var(--line)}
+  .label{
+    display:flex;align-items:center;gap:10px;
+    font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--orange-deep);margin:0 0 12px;
+  }
+  .label::before{content:"";width:26px;height:2px;border-radius:2px;background:var(--orange)}
+  .label span{color:var(--muted);opacity:.75;letter-spacing:.1em}
+  h2{font-size:clamp(24px,3.3vw,31px);margin-bottom:20px}
+  .lead{font-size:18px;max-width:740px}
+  p{margin:0 0 16px}
+  p:last-child{margin-bottom:0}
+
+  /* ---------- profile ---------- */
+  .profile-grid{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
+  .photo-wrap{position:sticky;top:96px}
+  .photo{
+    position:relative;aspect-ratio:4/5;border-radius:12px;overflow:hidden;
+    border:1px solid var(--line);background:linear-gradient(160deg,#12395f,#1d4f7a);
+    box-shadow:var(--shadow-lg);
+  }
+  .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;display:block}
+  .photo-fallback{
+    position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:10px;
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,.07) 1px, transparent 1px);
+    background-size:26px 26px;
+  }
+  .photo-fallback b{font-family:Georgia,serif;font-size:64px;color:#fff;line-height:1;letter-spacing:2px}
+  .photo-fallback i{width:34px;height:2px;background:var(--orange);border-radius:2px;display:block}
+  .photo-tag{
+    display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+    font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;
+  }
+  .photo-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--orange)}
+  .profile-grid p strong{color:var(--ink);font-weight:600}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 26px}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:var(--shadow)}
+  .fact .k{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-deep);opacity:.9;margin-bottom:3px}
+  .fact .v{color:var(--ink);font-size:14.5px;line-height:1.45}
+
+  /* ---------- education ---------- */
+  .timeline{position:relative;margin-top:6px;padding-left:30px}
+  .timeline::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--orange),var(--accent))}
+  .tl-item{position:relative;padding:0 0 28px}
+  .tl-item:last-child{padding-bottom:0}
+  .tl-item::before{content:"";position:absolute;left:-30px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:2.5px solid var(--accent)}
+  .tl-item.current::before{background:var(--orange);border-color:var(--orange);box-shadow:0 0 0 4px var(--orange-soft)}
+  .tl-when{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .tl-item h3{font-size:19px;margin:4px 0 4px}
+  .tl-item p{margin:0;font-size:15.5px}
+  .score{
+    display:inline-block;margin-left:6px;font-size:12.5px;font-weight:600;color:var(--orange-deep);
+    background:var(--orange-soft);border:1px solid var(--orange-line);border-radius:999px;
+    padding:1px 9px;vertical-align:1px;white-space:nowrap;
+  }
+
+  /* ---------- cards ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:4px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;
+    box-shadow:var(--shadow);transition:transform .18s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--orange-line)}
+  .card .ico{width:36px;height:36px;border-radius:9px;background:var(--orange-soft);display:flex;align-items:center;justify-content:center;margin-bottom:13px}
+  .card .ico svg{width:19px;height:19px;stroke:var(--orange-deep);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-size:16px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-weight:600;margin-bottom:6px}
+  .card p{font-size:14.5px;color:var(--body);margin:0}
+
+  /* ---------- quotes ---------- */
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:4px}
+  .quote{margin:0;position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px 22px 22px;box-shadow:var(--shadow);overflow:hidden}
+  .quote::before{
+    content:"\201C";position:absolute;top:2px;right:14px;
+    font-family:Georgia,serif;font-size:62px;line-height:1;color:#f7d3b4;
+  }
+  .quote blockquote{margin:0;font-family:Georgia,serif;font-style:italic;font-size:16.5px;line-height:1.55;color:var(--ink);position:relative}
+  .quote figcaption{margin-top:16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-deep)}
+  .quote figcaption span{display:block;color:var(--muted);letter-spacing:.06em;text-transform:none;font-size:12.5px;margin-top:2px}
+
+  /* ---------- hobbies ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+  .chip{border:1px solid var(--orange-line);background:#fff;color:var(--orange-deep);border-radius:999px;padding:9px 18px;font-size:14.5px;font-weight:500}
+
+  /* ---------- contact ---------- */
+  .contact-box{
+    background:var(--accent);border-radius:14px;border-top:5px solid var(--orange);padding:50px 40px;text-align:center;
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size:30px 30px;
+  }
+  .contact-box h2{color:#fff;margin-bottom:12px}
+  .contact-box p{color:#c3d4e5;max-width:540px;margin:0 auto 26px}
+  .contact-box .cta{margin-top:0}
+  .contact-box .btn-light{background:#fff;color:var(--orange-deep);border:1px solid var(--orange-line);box-shadow:none}
+  .contact-box .btn-light:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+  .contact-box .btn-outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+  .contact-box .btn-outline:hover{background:rgba(255,255,255,.1)}
+  .contact-meta{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-top:26px;color:#a9c1d8;font-size:14px}
+
+  footer{padding:32px 0;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  footer a{color:var(--body);text-decoration:none;border-bottom:1px solid var(--line)}
+  footer a:hover{color:var(--orange-deep);border-color:var(--orange-line)}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:900px){
+    .nav-links{
+      display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+      border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:6px 0;
+      box-shadow:0 12px 24px rgba(16,24,40,.08);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:13px 24px;width:100%;font-size:16px}
+    .nav-links a::after{display:none}
+    .nav-cta{display:none}
+    .nav-links a.cv-link{display:block}
+    .menu-btn{display:block}
+  }
+  @media (max-width:860px){
+    .profile-grid{grid-template-columns:1fr;gap:32px}
+    .photo-wrap{position:static;max-width:300px}
+    .cards,.quotes{grid-template-columns:1fr 1fr}
+    section{padding:62px 0}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    .eyebrow{font-size:11px;letter-spacing:.1em;padding:6px 13px;gap:7px}
+    .motto-by{font-size:12px;letter-spacing:.06em}
+    .photo-wrap{margin:0 auto}
+    .hero-inner{padding:60px 20px 68px}
+    .cards,.quotes{grid-template-columns:1fr}
+    .facts{grid-template-columns:1fr}
+    .contact-box{padding:38px 22px}
+    .cta .btn{width:100%}
+    .photo-wrap{max-width:260px}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">Amit C. <span>Bandivaddar</span></a>
+    <div class="nav-right">
+      <nav class="nav-links" id="navLinks">
+        <a href="#profile">Profile</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#interests">Interests</a>
+        <a href="#quotes">Quotes</a>
+        <a href="#contact">Contact</a>
+        <a class="cv-link" href="Amit-Bandivaddar-CV.pdf" download>Download CV (PDF)</a>
+      </nav>
+      <a class="nav-cta" href="Amit-Bandivaddar-CV.pdf" download>
+        <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+        CV
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Civil Engineering Student · Belagavi</span>
+      <h1>Amit C. Bandivaddar</h1>
+      <p class="tagline">Learning how buildings, bridges and roads are designed and built — and working towards safe, sustainable and innovative infrastructure.</p>
+      <p class="motto">“Engineering the future, one foundation at a time.”</p>
+      <p class="motto-by">— Amit C. Bandivaddar | Future Civil Engineer</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="Amit-Bandivaddar-CV.pdf" download>
+          <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+          Download CV
+        </a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+      <p class="hero-note">Open to internships, site exposure and student projects.</p>
+    </div>
+  </div>
+
+  <!-- PROFILE -->
+  <section id="profile">
+    <div class="wrap">
+      <div class="profile-grid reveal">
+        <div class="photo-wrap">
+          <div class="photo">
+            <div class="photo-fallback" aria-hidden="true"><b>AB</b><i></i></div>
+            <img src="profile.jpg" alt="Amit C. Bandivaddar" onerror="this.remove()">
+          </div>
+          <div class="photo-tag">B.E. Civil · 1st Semester</div>
+        </div>
+        <div>
+          <p class="label"><span>01</span> Profile</p>
+          <h2>About me</h2>
+          <p class="lead">Hello! I'm Amit, a Civil Engineering student at KLS Gogte Institute of Technology, Belagavi, Karnataka.</p>
+          <p>I am passionate about construction, building design, infrastructure development and engineering, and I enjoy learning how buildings, bridges, roads and other structures are designed and constructed.</p>
+          <p>I believe in continuous learning, creativity and practical problem-solving, and I am building strong technical knowledge alongside hands-on site understanding.</p>
+          <p><strong>My career goal:</strong> to become a successful civil engineer and contribute to quality buildings, roads, bridges and infrastructure.</p>
+          <div class="facts">
+            <div class="fact"><div class="k">Hometown</div><div class="v">Mahalingapur, Karnataka</div></div>
+            <div class="fact"><div class="k">Course</div><div class="v">B.E. Civil Engineering</div></div>
+            <div class="fact"><div class="k">College</div><div class="v">KLS Gogte Institute of Technology, Belagavi</div></div>
+            <div class="fact"><div class="k">Pre-University</div><div class="v">Science · 93.33%</div></div>
+            <div class="fact"><div class="k">SSLC</div><div class="v">Basava High School, Belagali · 90.24%</div></div>
+            <div class="fact"><div class="k">Email</div><div class="v"><a href="mailto:amitchannappa7@gmail.com">amitchannappa7@gmail.com</a></div></div>
+          </div>
+          <a class="btn btn-primary" href="Amit-Bandivaddar-CV.pdf" download>
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+            Download my CV (PDF)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="wrap reveal">
+      <p class="label"><span>02</span> Education</p>
+      <h2>The road so far</h2>
+      <div class="timeline">
+        <div class="tl-item current">
+          <div class="tl-when">2026 — Present</div>
+          <h3>B.E. Civil Engineering</h3>
+          <p>KLS Gogte Institute of Technology, Udyambag, Belagavi — currently in the first semester.</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-when">Pre-University</div>
+          <h3>Science (PUC) <span class="score">93.33%</span></h3>
+          <p>Konnur Science PU College, Yallatti.</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-when">SSLC</div>
+          <h3>Basava High School <span class="score">90.24%</span></h3>
+          <p>Belagali.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div class="wrap reveal">
+      <p class="label"><span>03</span> Achievements</p>
+      <h2>Beyond the classroom</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4zM8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3M12 13v4M9 21h6M10 21l.5-4h3l.5 4"/></svg></div>
+          <h3>2nd Prize — Volleyball</h3>
+          <p>Secured second place in the cluster-level volleyball competition.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3.5 8.5c5 2 12 2 17 0M3.5 15.5c5-2 12-2 17 0"/></svg></div>
+          <h3>Sports Participation</h3>
+          <p>Took part in sports activities and competitions alongside academics.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5V5.5zM20 18v3H6.5A2.5 2.5 0 0 1 4 18.5M8 7h8M8 11h5"/></svg></div>
+          <h3>Strong Academics</h3>
+          <p>Completed school and pre-university with 90.24% and 93.33%.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERESTS -->
+  <section id="interests">
+    <div class="wrap reveal">
+      <p class="label"><span>04</span> Interests</p>
+      <h2>What I want to work on</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+          <h3>Structural Engineering</h3>
+          <p>How loads move through a structure, and how it is made strong and safe.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V6a2 2 0 0 1 2-2h9l5 5v11M8 9h5M8 13h8M8 17h8"/></svg></div>
+          <h3>Building Planning &amp; Design</h3>
+          <p>Layouts, drawings and the practical decisions behind a good building.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M2 20h20M6 20V9h12v11M9 9V4h6v5M12 13v3"/></svg></div>
+          <h3>Construction Technology</h3>
+          <p>Materials, methods and machines that turn a drawing into a finished structure.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M3 21h18M15 7h6v6"/></svg></div>
+          <h3>AutoCAD &amp; 2D Drawing</h3>
+          <p>Producing precise, to-scale plans and drawings on the computer.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20V7"/></svg></div>
+          <h3>Infrastructure Development</h3>
+          <p>Roads, bridges, water and public works that hold a community together.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5M3 17l9 5 9-5"/></svg></div>
+          <h3>3D Building Modelling</h3>
+          <p>Building a structure in three dimensions before it goes up on site.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section id="quotes">
+    <div class="wrap reveal">
+      <p class="label"><span>05</span> Quotes</p>
+      <h2>Lines that keep me going</h2>
+      <div class="quotes">
+        <figure class="quote">
+          <blockquote>We shape our buildings; thereafter they shape us.</blockquote>
+          <figcaption>Winston Churchill</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>Form ever follows function.</blockquote>
+          <figcaption>Louis H. Sullivan<span>Architect, 1896</span></figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>Less is more.</blockquote>
+          <figcaption>Ludwig Mies van der Rohe<span>Architect</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOBBIES -->
+  <section id="hobbies">
+    <div class="wrap reveal">
+      <p class="label"><span>06</span> Hobbies</p>
+      <h2>Off the drawing board</h2>
+      <p class="lead">When I'm not studying, you'll usually find me on a court or with a pen in hand.</p>
+      <div class="chips">
+        <span class="chip">Volleyball</span>
+        <span class="chip">Kabaddi</span>
+        <span class="chip">Drawing &amp; Sketching</span>
+        <span class="chip">Writing</span>
+        <span class="chip">Singing</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap reveal">
+      <div class="contact-box">
+        <h2>Let's build something</h2>
+        <p>Open to internships, student projects, site visits and conversations about civil engineering.</p>
+        <div class="cta">
+          <a class="btn btn-light" href="mailto:amitchannappa7@gmail.com">amitchannappa7@gmail.com</a>
+          <a class="btn btn-outline" href="Amit-Bandivaddar-CV.pdf" download>
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+            Download CV
+          </a>
+        </div>
+        <div class="contact-meta">
+          <span>Belagavi, Karnataka, India</span>
+          <span>KLS Gogte Institute of Technology</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> Amit C. Bandivaddar · <a href="mailto:amitchannappa7@gmail.com">amitchannappa7@gmail.com</a> · Thank you for visiting my portfolio.</div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var btn = document.getElementById('menuBtn');
+  var links = document.getElementById('navLinks');
+  btn.addEventListener('click', function () {
+    var open = links.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      links.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.1 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+</script>
+</body>
+</html>
